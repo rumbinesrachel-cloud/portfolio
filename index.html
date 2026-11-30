@@ -1,0 +1,450 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sherwin Dohinog | 4th-Year BSIT OJT Portfolio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  <!-- Devicon & FontAwesome for crisp tech & UI icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="style.css" />
+  <!-- EmailJS Browser SDK for Direct Background Email Sending (Never opens mail app/Chrome) -->
+  <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+</head>
+<body>
+  <!-- Custom Glowing Stars & Constellation Canvas -->
+  <canvas id="particle-canvas"></canvas>
+
+  <!-- Sticky Glassmorphic Navbar -->
+  <header class="navbar">
+    <div class="nav-container">
+      <a href="#home" class="logo">Sherwin<span>.dev</span></a>
+      <nav class="nav-links" id="nav-links">
+        <a href="#home" class="nav-link active">Home</a>
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Toggle Menu">
+        <i class="fas fa-bars"></i>
+      </button>
+    </div>
+  </header>
+
+  <main>
+    <!-- ==================== HOME / HERO SECTION ==================== -->
+    <section id="home" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1 class="hero-title stagger-1">
+            Hi, I'm <span class="accent-text">Sherwin Dohinog</span>
+          </h1>
+          <h2 class="hero-subtitle stagger-2">
+            4th-Year BSIT Student &bull; 
+          </h2>
+          <p class="hero-description stagger-3">
+            A 4th-year BS Information Technology student at St. Anthony’s College, Antique, eager to learn, 
+            develop new skills, and embrace challenges. Passionate about technology and personal growth, 
+            seeking an OJT opportunity to gain practical experience and grow professionally.
+          </p>
+
+          <div class="hero-buttons stagger-4">
+            <a href="#contact" class="btn btn-primary">Get In Touch</a>
+            <a href="#projects" class="btn btn-outline">View My Work</a>
+          </div>
+
+          <div class="hero-stats stagger-5">
+            <div class="stat-item">
+              <span class="stat-number">4th Yr</span>
+              <span class="stat-label">BSIT Standing</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">2</span>
+              <span class="stat-label">HCI Awards</span>
+            </div>
+            <div class="stat-item">
+              <span class="stat-number">Jan 2027</span>
+              <span class="stat-label">OJT Availability</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive 3D Hanging ID Card -->
+        <div class="hero-card-wrapper stagger-3">
+          <div class="lanyard-strap"></div>
+          <div class="id-card-tilt-container" id="id-card-container">
+            <div class="id-card" id="id-card">
+              <!-- Lanyard Punch Hole -->
+              <div class="id-hole"></div>
+              <!-- Holographic Cursor Glare -->
+              <div class="id-glare" id="id-glare"></div>
+
+              <div class="id-photo-area">
+                <!-- Replace 'profile.jpg' with your graduation/formal portrait -->
+                <img src="image2.png" alt="Sherwin Dohinog Portrait" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=600&q=80'">
+                <div class="id-photo-vignette"></div>
+              </div>
+
+              <!-- Bottom Glass Footer inside ID Card -->
+              <div class="id-card-footer">
+                <div class="id-user-info">
+                  <div class="id-avatar-mini">
+                    <img src="image2.png" alt="Mini Avatar" onerror="this.src='https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=100&q=80'">
+                  </div>
+                  <div>
+                    <div class="id-handle">@sherwindohinog</div>
+                    <div class="id-status">
+                      <span class="status-dot"></span> Available for OJT
+                    </div>
+                  </div>
+                </div>
+                <a href="#contact" class="id-hire-btn">Hire Me</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== ABOUT, EDUCATION & CERTIFICATES ==================== -->
+    <section id="about" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <!-- Original About Me text preserved -->
+        <div class="about-bio">
+          <p>
+            Hello! I'm a dedicated 4th-year Bachelor of Science in Information Technology (BSIT) student with a 
+            strong willingness to learn, grow, and develop new skills. I welcome new experiences and challenges
+            as opportunities for personal and professional growth, always striving to improve myself and contribute
+            positively wherever I go.
+          </p>
+          <p>
+            As I prepare to begin my On-the-Job Training (OJT) in January 2027, I look forward to gaining practical 
+            experience, learning from experienced professionals, applying my knowledge in a real-world work 
+            environment, and contributing positively to the organization.
+          </p>
+        </div>
+
+        <!-- 3 Highlight Cards matching Zip 1 layout -->
+        <div class="about-highlights-grid">
+          <div class="glass-card highlight-box">
+            <span class="highlight-num">500+</span>
+            <span class="highlight-text">Required OJT Hours</span>
+          </div>
+          <div class="glass-card highlight-box">
+            <span class="highlight-num">2027</span>
+            <span class="highlight-text">Expected BSIT Graduation</span>
+          </div>
+          <div class="glass-card highlight-box">
+            <span class="highlight-num">2</span>
+            <span class="highlight-text">HCI Competition Awards</span>
+          </div>
+        </div>
+
+        <!-- Educational Background & Certificates Split Grid -->
+        <div class="edu-cert-grid">
+          <!-- Educational Background -->
+          <div class="glass-card info-panel">
+            <h3 class="panel-heading"><i class="fas fa-graduation-cap"></i> Educational Background</h3>
+            <div class="timeline">
+              <div class="timeline-item">
+                <span class="timeline-badge">Expected Graduation: 2027</span>
+                <h4>Bachelor of Science in Information Technology (BSIT)</h4>
+                <p class="timeline-school">St. Anthony’s College</p>
+                <p class="timeline-desc">San Angel, San Jose, Antique</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-badge">2022 – 2023</span>
+                <h4>Secondary Education</h4>
+                <p class="timeline-school">Antique National School</p>
+                <p class="timeline-desc">San Jose, Antique</p>
+              </div>
+              <div class="timeline-item">
+                <span class="timeline-badge">2016 – 2017</span>
+                <h4>Elementary Education</h4>
+                <p class="timeline-school">San Angel, Malaiba Elementary School</p>
+                <p class="timeline-desc">San Jose, Antique</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Certifications & Achievements with Certificate Photo Previews -->
+          <div class="glass-card info-panel">
+            <h3 class="panel-heading"><i class="fas fa-award"></i> Certifications & Achievements</h3>
+            <ul class="cert-list">
+              <li class="cert-item">
+                <div class="cert-thumb" onclick="openCertModal('documentation.png', 'Best Documentation — HCI Pitching Competition (2024)')">
+                  <img src="documentation.png" alt="Best Documentation Certificate">
+                </div>
+                <div class="cert-details">
+                  <h4>Best Documentation</h4>
+                  <span>HCI Pitching Competition (2024) &bull; Team Detectora</span>
+                  <button type="button" class="cert-view-btn" onclick="openCertModal('documentation.png', 'Best Documentation — HCI Pitching Competition (2024)')">
+                    <i class="fas fa-expand"></i> View Certificate
+                  </button>
+                </div>
+              </li>
+              <li class="cert-item">
+                <div class="cert-thumb" onclick="openCertModal('videopitch.png', 'Best Video Pitch — HCI Pitching Competition (2024)')">
+                  <img src="videopitch.png" alt="Best Video Pitch Certificate">
+                </div>
+                <div class="cert-details">
+                  <h4>Best Video Pitch</h4>
+                  <span>HCI Pitching Competition (2024) &bull; Team Detectora</span>
+                  <button type="button" class="cert-view-btn" onclick="openCertModal('videopitch.png', 'Best Video Pitch — HCI Pitching Competition (2024)')">
+                    <i class="fas fa-expand"></i> View Certificate
+                  </button>
+                </div>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== SKILLS & TECHNOLOGIES ==================== -->
+    <section id="skills" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Skills & Technologies</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <!-- 3D Interactive Folder Cards (Matches Zip 1 UI) -->
+        <div class="skills-folder-grid">
+          <!-- Folder 1: Web Development -->
+          <div class="folder-wrapper">
+            <div class="folder-tab"></div>
+            <div class="folder-card">
+              <div class="folder-content">
+                <h3>WEB DEVELOPMENT</h3>
+                <p>Basic Web Development, HTML, CSS, and Bootstrap – Building clean and responsive web pages</p>
+              </div>
+              <div class="folder-footer">
+                <div class="floating-icons">
+                  <span class="tech-bubble" title="HTML5"><i class="devicon-html5-plain colored"></i></span>
+                  <span class="tech-bubble" title="CSS3"><i class="devicon-css3-plain colored"></i></span>
+                  <span class="tech-bubble" title="Bootstrap"><i class="devicon-bootstrap-plain colored"></i></span>
+                </div>
+                <span class="view-more">Hover card &rsaquo;</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Folder 2: Office & Data -->
+          <div class="folder-wrapper">
+            <div class="folder-tab"></div>
+            <div class="folder-card">
+              <div class="folder-content">
+                <h3>OFFICE & DATA</h3>
+                <p>Microsoft Office (Word, Excel, PowerPoint), File & Document Management, Data Entry & Encoding</p>
+              </div>
+              <div class="folder-footer">
+                <div class="floating-icons">
+                  <span class="tech-bubble" title="MS Word"><i class="fas fa-file-word" style="color:#3b82f6"></i></span>
+                  <span class="tech-bubble" title="MS Excel"><i class="fas fa-file-excel" style="color:#22c55e"></i></span>
+                  <span class="tech-bubble" title="MS PowerPoint"><i class="fas fa-file-powerpoint" style="color:#f97316"></i></span>
+                </div>
+                <span class="view-more">Hover card &rsaquo;</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Folder 3: IT & Systems -->
+          <div class="folder-wrapper">
+            <div class="folder-tab"></div>
+            <div class="folder-card">
+              <div class="folder-content">
+                <h3>IT & SYSTEMS</h3>
+                <p>Basic Hardware and Software Familiarity, Windows Operating System, and Document Organization</p>
+              </div>
+              <div class="folder-footer">
+                <div class="floating-icons">
+                  <span class="tech-bubble" title="Windows OS"><i class="devicon-windows8-original colored"></i></span>
+                  <span class="tech-bubble" title="Hardware & Software"><i class="fas fa-desktop" style="color:#f8fafc"></i></span>
+                  <span class="tech-bubble" title="File Management"><i class="fas fa-folder-open" style="color:#facc15"></i></span>
+                </div>
+                <span class="view-more">Hover card &rsaquo;</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Soft Skills Strip -->
+        <div class="soft-skills-container">
+          <h3 class="soft-skills-heading">Core Soft Skills</h3>
+          <div class="soft-skills-list">
+            <div class="soft-skill-pill"><i class="fas fa-seedling"></i> Willingness to Learn</div>
+            <div class="soft-skill-pill"><i class="fas fa-comments"></i> Communication Skills</div>
+            <div class="soft-skill-pill"><i class="fas fa-users"></i> Teamwork and Collaboration</div>
+            <div class="soft-skill-pill"><i class="fas fa-clock"></i> Time Management</div>
+            <div class="soft-skill-pill"><i class="fas fa-bolt"></i> Learners and Adaptable</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== FEATURED PROJECTS ==================== -->
+    <section id="projects" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Featured Projects</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <!-- 3D Flip Project Cards showcasing Rebadulla Animal Care & EduTrack -->
+        <div class="projects-grid two-projects-center">
+          <!-- Project 1: Rebadulla Animal Care -->
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="project-badge">Web Development</span>
+                <div class="project-preview-photo">
+                  <img src="rebadulla.jpg" alt="Rebadulla Animal Care Website Screenshot">
+                </div>
+                <div class="project-info">
+                  <h3>Rebadulla Animal Care</h3>
+                  <p>Online veterinary clinic appointment booking and pet visit tracking web platform built for Antique pet owners.</p>
+                </div>
+              </div>
+              <div class="flip-card-back">
+                <h3>Technologies Used</h3>
+                <div class="tech-grid-back">
+                  <div class="tech-tile"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+                  <div class="tech-tile"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+                  <div class="tech-tile"><i class="devicon-bootstrap-plain colored"></i><span>Bootstrap</span></div>
+                  <div class="tech-tile"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+                  <div class="tech-tile"><i class="fas fa-globe" style="color:#f97316"></i><span>Vercel</span></div>
+                  <div class="tech-tile"><i class="fas fa-mobile-screen" style="color:#f97316"></i><span>Responsive</span></div>
+                </div>
+                <div class="project-links">
+                  <a href="https://rebadulla-dohinog.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                    <i class="fas fa-external-link-alt"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2: EduTrack -->
+          <div class="flip-card">
+            <div class="flip-card-inner">
+              <div class="flip-card-front">
+                <span class="project-badge">EdTech Prototype</span>
+                <div class="project-preview-photo">
+                  <img src="edutrack.jpg" alt="EduTrack Academic Analytics Portal Screenshot">
+                </div>
+                <div class="project-info">
+                  <h3>EduTrack.</h3>
+                  <p>Precision analytics and role-based academic growth workspace supporting Student, Teacher, and Parent portals.</p>
+                </div>
+              </div>
+              <div class="flip-card-back">
+                <h3>Technologies Used</h3>
+                <div class="tech-grid-back">
+                  <div class="tech-tile"><i class="devicon-html5-plain colored"></i><span>HTML5</span></div>
+                  <div class="tech-tile"><i class="devicon-css3-plain colored"></i><span>CSS3</span></div>
+                  <div class="tech-tile"><i class="devicon-bootstrap-plain colored"></i><span>Bootstrap</span></div>
+                  <div class="tech-tile"><i class="devicon-javascript-plain colored"></i><span>JavaScript</span></div>
+                  <div class="tech-tile"><i class="fas fa-chart-line" style="color:#f97316"></i><span>Analytics UI</span></div>
+                  <div class="tech-tile"><i class="fas fa-globe" style="color:#f97316"></i><span>Vercel</span></div>
+                </div>
+                <div class="project-links">
+                  <a href="https://prototype-edutrack-1olk.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn-sm btn-primary">
+                    <i class="fas fa-external-link-alt"></i> Live Demo
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      
+    </section>
+
+    <!-- ==================== CONTACT INFORMATION ==================== -->
+    <section id="contact" class="section reveal">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="title-underline"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info">
+            <h3>Let's work together!</h3>
+            <p>
+              I'm actively looking for an OJT / Internship position starting January 2027.
+              Whether you have a role available, a project inquiry, or just want to connect,
+              feel free to reach out!
+            </p>
+
+            <div class="contact-details">
+              <div class="contact-row">
+                <span class="contact-icon"><i class="fas fa-envelope"></i></span>
+                <a href="mailto:dohinogsherwin@sac.edu.ph" class="contact-link">dohinogsherwin@sac.edu.ph</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon"><i class="fas fa-phone"></i></span>
+                <a href="tel:09525080135" class="contact-link">09525080135</a>
+              </div>
+              <div class="contact-row">
+                <span class="contact-icon"><i class="fas fa-location-dot"></i></span>
+                <span>San Angel, San Jose, Antique</span>
+              </div>
+            </div>
+
+            <div class="social-links">
+              <a href="mailto:dohinogsherwin@sac.edu.ph" aria-label="Email" class="social-btn"><i class="fas fa-envelope"></i></a>
+              <a href="https://rebadulla-dohinog.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="Featured Project" class="social-btn"><i class="fas fa-globe"></i></a>
+              <a href="tel:09525080135" aria-label="Phone" class="social-btn"><i class="fas fa-phone"></i></a>
+            </div>
+          </div>
+
+          <form class="glass-card contact-form" id="contact-form">
+            <div class="form-group">
+              <input type="text" id="name" name="from_name" placeholder="Your Name" required />
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="reply_to" placeholder="Your Email" required />
+            </div>
+            <div class="form-group">
+              <input type="text" id="subject" name="subject" placeholder="Subject (e.g., OJT Internship Opportunity)" required />
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" rows="5" placeholder="Your Message" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full" id="submit-btn">
+              <i class="fas fa-paper-plane"></i> Send Message
+            </button>
+            <p class="form-feedback" id="form-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Certificate Lightbox Modal -->
+  <div class="cert-modal" id="cert-modal" onclick="closeCertModal()">
+    <div class="cert-modal-box" onclick="event.stopPropagation()">
+      <button type="button" class="cert-modal-close" onclick="closeCertModal()" aria-label="Close Certificate">&times;</button>
+      <img id="cert-modal-img" src="" alt="Certificate Preview">
+      <p id="cert-modal-caption"></p>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <p>&copy; 2026 Sherwin Dohinog &bull; 4th-Year BSIT OJT Portfolio. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
